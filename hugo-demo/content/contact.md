@@ -8,6 +8,8 @@ Mail: [info@seal.nl](mailto:info@seal.nl)
 
 Volg ons op [Instagram](https://www.instagram.com/vaarschoolseal/) voor de laatste nieuwtjes!
 
+## Het Wiggershuis
+
 Vaarschool SEAL is onderdeel van Scouting Olav. De cursusweken vinden plaats in en rondom Het Wiggershuis, één van de onderkomens van Scouting Olav.
 
 Het Wiggershuis\
