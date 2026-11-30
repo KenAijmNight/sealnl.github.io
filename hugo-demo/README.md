@@ -18,4 +18,4 @@ De meegeleverde themabasis is afkomstig van [Roxo Hugo](https://github.com/sitep
 
 - Bepaal hoe de Hugo-build naar de bestaande hosting wordt gepubliceerd; deze map bevat geen nieuwe publicatie-instellingen.
 - Controleer de inschrijflink: de aangeleverde Microsoft Forms-link is eerder als cursistenformulier aangeduid en staat in dit voorstel bij medewerkers. Microsoft Forms meldde tijdens de controle dat het formulier momenteel niet kan worden beantwoord.
-- Bevestig welk contactadres gebruikt moet worden: de contactpagina noemt `info@seal.nl`, de inschrijfpagina `seal@scouting-olav.nl`.
+- Het contactadres op de website is `seal@scouting-olav.nl`.

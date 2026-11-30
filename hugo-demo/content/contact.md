@@ -4,7 +4,7 @@ title: "Contact"
 
 Ben je enthousiast geworden of heb je nog een vraag? Wij zijn bereikbaar via mail:
 
-Mail: [info@seal.nl](mailto:info@seal.nl)
+Mail: [seal@scouting-olav.nl](mailto:seal@scouting-olav.nl)
 
 Volg ons op [Instagram](https://www.instagram.com/vaarschoolseal/) voor de laatste nieuwtjes!
 
